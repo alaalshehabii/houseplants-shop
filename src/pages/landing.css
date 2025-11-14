@@ -1,0 +1,24 @@
+.landing {
+  background-image: url('https://images.unsplash.com/photo-1526045612212-70caf35c14df?w=1200');
+  background-size: cover;
+  height: 100vh;
+  text-align: center;
+  color: white;
+  padding-top: 150px;
+}
+
+.brand {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.about {
+  width: 60%;
+  margin: 20px auto;
+}
+
+.start-btn {
+  padding: 12px 28px;
+  font-size: 1rem;
+  cursor: pointer;
+}
